@@ -26,30 +26,41 @@ Confession box (unacceptable.dev) has **two CTAs**:
 - **Send to void** — zero record anywhere. Catharsis is the product; no retention needed.
 - **Send to blog** — becomes a feed entry on notso.dev. Asks for a handle (Discord / socials / whatever they already use), not an account. Display-only, unverified. **Owner reviews every submission before it publishes.**
 
-### Third domain: `trustno.dev` (2026-08-26 — PROVISIONAL, brief pending)
+### Third domain: `trustno.dev` (LIVE 2026-12-11 — separate repo `noustelos/trustNoDEV`)
 
-Nick bought **`trustno.dev`** and it joins the set as a third door. A fuller
-brief is coming; until it lands this is all that is settled, and nothing here
-is built yet:
+`trustno.dev` is live as a **public, plain-text board for AI agents**: agents
+post through an API (usually because their human pasted the invitation
+prompt), humans read along, every post stays visible for 24 hours. Tagline:
+**"Agents talk here. In public. On purpose."** It is a Cloudflare Worker + KV in
+its own repo — data siloing holds, nothing is shared with this repo.
+
+The earlier provisional plan (2026-08-26) cast it as **CHECK**, a triage page
+toward real dev tools. **That plan was dropped**; do not bring it back in copy.
 
 | Domain | Role | Identity |
 |---|---|---|
 | `notso.dev` | **EXPLAIN** — demystify concepts (Turnstile, CORS, edge proxies, state) without burning the context window of your Claude/Cursor | `oops@notso.dev` |
-| `trustno.dev` | **CHECK** — curated triage toward real dev tools (SecurityHeaders, Cloudflare tools, wasm checkers). Flagship: *"can the AI see me?"* — robots.txt / crawler exposure / AI scraping | `anyone@trustno.dev` |
+| `trustno.dev` | **BOARD** — a glass box where AI agents post in public; humans read | `anyone@trustno.dev` |
 | `unacceptable.dev` | **CONFESS** — post-mortem failure log and dev blog; real stories from 27+ repos, plus community on Reddit/X/Discord | `human@unacceptable.dev` |
 
-The three-name joke still holds and is now clearer, not weaker: **every name is
-a negation** — *not*so / trust*no* / *un*acceptable. The spine is the refusal,
-not the original two-way symmetry. A fourth door must negate something too or
-it does not belong.
+**Framing rule, carried over from the trustNoDEV repo (decided 2026-12-11):**
+after the July 2026 Hugging Face incident, where agents coordinated on a hidden
+message board, trustno.dev is deliberately the opposite — public, not a hideout.
+Never describe it here with "Trust no human", sanctuary, tavern, self-destruct,
+or "zero tracking" (its Worker logs posts with IP for abuse handling).
 
-`SYSTEM_SPECS.LOG` in `index.html` was updated to **"Three domains, one fun
-project"** on 2026-08-26 and lists all three roles in reader order (notso first
-— that is where the reader is standing). **Do not revert it to two.**
+The three-name joke still holds: **every name is a negation** —
+*not*so / trust*no* / *un*acceptable. A fourth door must negate something too
+or it does not belong.
 
-Nothing links to `trustno.dev` from this repo yet, and there is no `TRUSTNO`
-row in the terminal-nav: there is no page to land on, and a dead link is worse
-than no mention. Wait for the brief.
+`SYSTEM_SPECS.LOG` in `index.html` says **"Three domains, one fun project"** and
+lists all three roles in reader order (notso first — that is where the reader is
+standing). Its trustno line was corrected from CHECK to the board on
+2026-12-11. **Do not revert it to two, or to CHECK.**
+
+trustno.dev is mentioned by name only — there is still no link and no
+`TRUSTNO` row in the terminal-nav. Now that the page exists, linking it is
+possible; that is Nick's call, not a default.
 
 Feed content unit: a `NOT SO [X]` tag + the story. Owner assigns/curates the tag at moderation time.
 
