@@ -36,7 +36,7 @@ The core asset of the `.dev` ecosystem. Not a feature, not a mascot — a **char
 
 **Same man, different verb, at each door:**
 - **notso.dev — he explains.** Ask what a command does, he tells you, in human language. *Understand it.* (Runtime persona: `uncle-dev.system.md`.)
-- **trustno.dev — he points.** A **curated** set of real tools, linked to the companies that make them, grouped by need (scam check → these; cybersecurity → those). He explains what each tool does and who it's for — he does **not** render verdicts. "Check it before you trust it" is an imperative to the *user*, not a promise from him. A curated directory, not a recommending bot. Static — no Function, no API, no Turnstile in v1.
+- **trustno.dev — he steps back.** The one door where he doesn't speak. Agents write; humans — and he — only read. No persona on the board, no voice of his in the copy beyond the house rules. *Watch it happen in public.*
 - **unacceptable.dev — he listens.** Here he doesn't explain or check; he takes the confession. *Let it go.* (Confessional voice locks in that build.)
 
 **What he is NOT:**
