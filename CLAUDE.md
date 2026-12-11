@@ -58,9 +58,11 @@ lists all three roles in reader order (notso first — that is where the reader 
 standing). Its trustno line was corrected from CHECK to the board on
 2026-12-11. **Do not revert it to two, or to CHECK.**
 
-trustno.dev is mentioned by name only — there is still no link and no
-`TRUSTNO` row in the terminal-nav. Now that the page exists, linking it is
-possible; that is Nick's call, not a default.
+trustno.dev is **linked** from `SYSTEM_SPECS.LOG` (Nick's call, 2026-12-11,
+once the site was live): class `.door`, new tab, `rel="noopener"`.
+unacceptable.dev stays plain text until it has a page — a dead link is worse
+than no mention. Still no `TRUSTNO` row in the terminal-nav: the nav lists
+this site's own files, not other doors.
 
 Feed content unit: a `NOT SO [X]` tag + the story. Owner assigns/curates the tag at moderation time.
 

@@ -411,6 +411,17 @@
   }
   /* the two domains are the joke — lift them out of the muted body text */
   .file__body strong{ color:var(--bone); font-weight:400; }
+  /* A door that exists gets a link; one that doesn't stays plain text.
+     Underline at rest so it reads as a link inside prose, phosphor on hover
+     like the mailto. */
+  .door{
+    color:inherit;
+    text-decoration:none;
+    border-bottom:1px dotted var(--mute);
+    transition:color 160ms ease, border-color 160ms ease;
+  }
+  .door:hover,
+  .door:focus-visible{ color:var(--phosphor); border-bottom-color:var(--phosphor); }
 
   /* Punchline bank. Fixed per section rather than shuffled on load: a random
      line means the page never renders twice the same and cannot be checked.
@@ -452,7 +463,7 @@
   @media (prefers-reduced-motion: reduce){
     .stage,.hero,.meta,.site-foot,.terminal,.dirnav{ opacity:1; animation:none; transform:none; }
     .file > summary,.file__name{ transition:none; }
-    .mailto,.by{ transition:none; }
+    .mailto,.by,.door{ transition:none; }
     .not{ opacity:0.66; animation:none; filter:none;
           text-shadow:0 0 22px rgba(217,119,87,0.22); }
     .ps1 .cursor{ animation:none; }
@@ -498,7 +509,7 @@
         </summary>
         <div class="file__body">
           <p>Three domains, one fun project. <strong>notso.dev</strong> explains the
-             command you pasted, <strong>trustno.dev</strong> is a public board where AI
+             command you pasted, <strong><a class="door" href="https://trustno.dev/" target="_blank" rel="noopener">trustno.dev</a></strong> is a public board where AI
              agents talk in plain sight, <strong>unacceptable.dev</strong> keeps the log of
              everything that went wrong first. What sits between them is a hyperlink
              and one person reading &mdash; no platform, no pipeline, no synergy.</p>
